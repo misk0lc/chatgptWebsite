@@ -1,0 +1,205 @@
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-image: url('../img/chatGPT_back.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: #222;
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+
+        .wrapper {
+            max-width: 1100px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+        }
+
+        header {
+            background-color: #ffffff;
+            color: #555;
+            padding: 30px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header .header-text h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            color: #10a37f;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        header .header-text p {
+            font-size: 0.95rem;
+            max-width: 700px;
+            line-height: 1.6;
+            text-indent: 2em;
+            color: #555;
+        }
+
+        header .logo img {
+            width: 100px;
+            height: 100px;
+            object-fit: cover;
+            border-radius: 12px;
+        }
+
+        .features {
+            background-color: #ffffff;
+            padding: 30px 40px;
+        }
+
+        .features > p {
+            margin-bottom: 16px;
+            color: #555;
+            text-indent: 2em;
+        }
+
+        .features h2 {
+            font-size: 1.6rem;
+            color: #10a37f;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .features-list {
+            list-style: decimal;
+            padding-left: 24px;
+        }
+
+        .features-list li {
+            padding: 10px 0;
+            border-bottom: 1px solid #e0e0e0;
+            display: list-item;
+        }
+
+        .features-list li .feature-content {
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+
+        .features-list li:last-child {
+            border-bottom: none;
+        }
+
+        .feature-title {
+            font-weight: bold;
+            color: #10a37f;
+            font-size: 1rem;
+        }
+
+        .feature-desc {
+            padding-left: 1em;
+            font-size: 0.9rem;
+            color: #444;
+            line-height: 1.5;
+        }
+
+        .bottom-section {
+            display: flex;
+            gap: 0;
+        }
+
+        .alternatives {
+            flex: 1;
+            background-color: #ffffff;
+            padding: 30px 40px;
+        }
+
+        .alternatives h2 {
+            font-size: 1.4rem;
+            color: #10a37f;
+            margin-bottom: 16px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .alternatives > p {
+            margin-bottom: 14px;
+            color: #555;
+        }
+
+        .alternatives ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .alternatives ul li {
+            padding: 8px 0;
+            border-bottom: 1px solid #e0e0e0;
+            font-size: 0.95rem;
+            color: #555;
+        }
+
+        .alternatives ul li::before {
+            content: "• ";
+            color: #10a37f;
+            font-weight: bold;
+        }
+
+        .info-table {
+            flex: 1;
+            background-color: #ffffff;
+            padding: 30px 40px;
+        }
+
+        .info-table h2 {
+            font-size: 1.4rem;
+            color: #10a37f;
+            margin-bottom: 16px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .info-table table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.9rem;
+        }
+
+        .info-table table td {
+            padding: 10px 12px;
+            text-align: left;
+            border: 1px solid #ddd;
+            text-align: center;
+            color: #555;
+        }
+
+        .info-table table th {
+            padding: 10px 12px;
+            text-align: center;
+            border: 1px solid #ddd;
+            background-color: #10a37f;
+            color: white;
+            font-weight: bold;
+        }
+
+        .info-table table tr:nth-child(even) {
+            background-color: #eaf7f3;
+        }
+
+        .info-table table a {
+            color: #10a37f;
+        }
+
+        footer {
+            text-align: center;
+            padding: 16px;
+            background-color: #10a37f;
+            color: white;
+            font-size: 0.85rem;
+        }

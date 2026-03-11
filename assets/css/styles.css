@@ -1,0 +1,86 @@
+/* ── Body & háttér ── */
+body {
+    background-image: url('../img/chatGPT_back.jpg');
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    background-attachment: fixed;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+
+/* ── Wrapper (fehér, lekerekített kártya) ── */
+#content {
+    max-width: 1100px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    border-radius: 16px;
+    overflow: hidden;
+    padding: 30px 40px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+}
+
+/* ── H1 ── */
+h1 {
+    color: #10a37f;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* ── H2 ── */
+h2 {
+    color: #10a37f;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 1.4rem;
+}
+
+/* ── Logo (feladat 15: jobbra lebeg, szélesség 20vw, margó 1vw) ── */
+#logo {
+    float: right;
+    width: 20vw;
+    margin: 1vw;
+    border-radius: 12px;
+}
+
+/* ── Minden kép 50%-os átlátszóság (feladat 14) ── */
+img {
+    opacity: 0.5;
+}
+
+/* ── ChatGPT név kiemelés (feladat 8) ── */
+.chatgpt-name {
+    color: #10a37f;
+    font-weight: bold;
+    font-style: italic;
+}
+
+.chatgpt-name:hover {
+    color: darkgreen;
+}
+
+/* ── Táblázat cellák: középre igazítás, 5px belső margó (feladat 16) ── */
+.table th,
+.table td {
+    text-align: center;
+    padding: 5px;
+}
+
+/* ── Táblázat th (első oszlop) előtérszíne sötétzöld (feladat 10, 16) ── */
+.table th {
+    color: darkgreen;
+}
+
+/* ── Táblázat háttérszíne #10a37f, 50%-os átlátszóság (feladat 16) ── */
+.table {
+    background-color: rgba(16, 163, 127, 0.5);
+}
+
+/* ── Linkek ne legyenek aláhúzva (feladat 17) ── */
+a,
+a:hover,
+a:visited,
+a:active {
+    text-decoration: none;
+}
